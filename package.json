@@ -8,7 +8,7 @@
 	"type": "module",
 	"main": "index.js",
 	"devDependencies": {
-		"@types/bun": "1.4.5",
+		"@types/bun": "1.5.0",
 		"@types/node": "26.6.6",
 		"bookmarklets-cli": "1.1.6",
 		"comment-parser": "1.4.7",
